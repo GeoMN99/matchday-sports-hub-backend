@@ -25,9 +25,9 @@ class League:
             home["played"] += 1
             away["played"] += 1
             home["gd"] += match.home_score - match.away_score
-            away["gd"] += match.away_score - macth.home_score
+            away["gd"] += match.away_score - match.home_score
 
-            if match.home_score > match>away_score:
+            if match.home_score > match.away_score:
                 home["won"] += 1
                 home["points"] += 3
                 away["loss"] += 1
@@ -36,12 +36,12 @@ class League:
                 away["points"] += 3
                 home["loss"] += 1
             else:
-                homw["draw"] += 1
+                home["draw"] += 1
                 away["draw"] += 1
                 home["points"] += 1
                 away["points"] += 1
 
-        return sorted(table.vlaue(), keys=lamda row: (row["points"], row["gd"]), reverse=True)
+        return sorted(table.values(), key=lambda row: (row["points"], row["gd"]), reverse=True)
 
     def to_dict(self) -> dict:
         return {"league_id": self.league_id, "name": self.name, "country":self.country}

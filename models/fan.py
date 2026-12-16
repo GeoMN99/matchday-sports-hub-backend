@@ -13,7 +13,7 @@ class Fan(User):
 
     def add_to_watchlist(self, match) -> None:
         if match not in self.watchlist:
-            self.matchlist.append(match)
+            self.watchlist.append(match)
 
     def remove_from_watchlist(self, match_id: str) -> None:
         self.watchlist = [m for m in self.watchlist if m.match_id != match_id]

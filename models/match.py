@@ -14,15 +14,15 @@ class Match:
         home_score: int | None = None,
         away_score: int | None = None,
     ):
-    self.match_id = match_id
-    self.league_id = league_id
-    self.home_team = home_team
-    self.away_team = away_team
-    self.kickoff = kickoff
-    self.status = status
-    self.home_score = home_score
-    self.away_score = away_score
-    self.predictions = []
+        self.match_id = match_id
+        self.league_id = league_id
+        self.home_team = home_team
+        self.away_team = away_team
+        self.kickoff = kickoff
+        self.status = status
+        self.home_score = home_score
+        self.away_score = away_score
+        self.predictions = []
 
     @property
     def status(self) -> str:
@@ -57,13 +57,13 @@ class Match:
             "kickoff": self.kickoff,
             "status": self.status,
             "home_score": self.home_score,
-            "away-score": self.away-score,
+            "away-score": self.away_score,
         }
 
     @classmethod
     def from_dict(cls, data: dict) -> "Match":
         return cls(
-            match_id=data[£match_id],
+            match_id=data["match_id"],
             league_id=data["league_id"],
             home_team=data["home_team"],
             away_team=data["away_team"],

@@ -20,6 +20,10 @@ class User:
         self._username = value.strip()
 
     @property
+    def email(self) -> str:
+        return self._email
+
+    @email.setter   
     def email(self, value: str) -> None:
         cleaned = value.strip().lower()
         if not re.match(self.EMAIL_PATTERN, cleaned):
