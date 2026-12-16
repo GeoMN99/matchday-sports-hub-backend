@@ -26,7 +26,7 @@ class Fan(User):
         return sum(p.points_awarded for p in self.predictions)
 
     def to_dict(self) -> dict:
-        data = super().to_dict
+        data = super().to_dict()
         data["favorite_club"] = self.favorite_club
         data["watchlist_ids"] = [m.match_id for m in self.watchlist]
         return data

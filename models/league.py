@@ -2,7 +2,7 @@ class League:
     def __init__(self, league_id: str, name: str, country: str):
         self.league_id = league_id
         self.name = name
-        self.counry = country
+        self.country = country
         self.matches = []                 # one to many: one league has many matches
 
     def add_match(self, match) -> None:
