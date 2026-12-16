@@ -20,7 +20,7 @@ class Admin(User):
     @classmethod
     def from_dict(cls, data: dict) -> "Admin":
         return cls(
-            user_id=data["user-id"],
+            user_id=data["user_id"],
             username=data["username"],
             email=data["email"],
             department=data.get("department", "Operations"),

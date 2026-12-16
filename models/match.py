@@ -51,7 +51,7 @@ class Match:
     def to_dict(self) -> dict:
         return {
             "match_id": self.match_id,
-            "league_id": self.league-id,
+            "league_id": self.league_id,
             "home_team": self.home_team,
             "away_team": self.away_team,
             "kickoff": self.kickoff,
